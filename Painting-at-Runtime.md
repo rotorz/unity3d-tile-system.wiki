@@ -91,22 +91,22 @@ mode (with `TileSystem.BeginBulkEdit` and `TileSystem.EndBulkEdit`):
 private void PaintTwoTiles(int row, int column)
 {
     this.tileSystem.BeginBulkEdit();
-	{
+    {
         this.brush.Paint(tileSystem, row, column);
         this.tileSystem.RefreshSurroundingTiles(row, column);
         this.brush.Paint(tileSystem, row, column + 1);
         this.tileSystem.RefreshSurroundingTiles(row, column + 1);
-	}
+    }
     this.tileSystem.EndBulkEdit();
 }
 
 private void PaintExampleTiles()
 {
     this.tileSystem.BeginBulkEdit();
-	{
+    {
         this.PaintTwoTiles(5, 5);
         this.PaintTwoTiles(6, 5);
-	}
+    }
     this.tileSystem.EndBulkEdit();
 }
 ```

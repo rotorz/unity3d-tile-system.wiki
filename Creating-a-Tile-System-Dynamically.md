@@ -34,8 +34,8 @@ public class DynamicallyCreateTileSystem : MonoBehaviour
         if (testBrush != null) {
             for (int i = 0; i < 15; ++i) {
                 testBrush.Paint(system, 5, i);
-			}
-		}
+            }
+        }
     }
 }
 ```

@@ -36,7 +36,7 @@ for (int row = 0; row < tileSystem.RowCount; ++row) {
         // Skip empty tile
         if (tile == null) {
             continue;
-		}
+        }
 
         // Do something with tile!
     }
@@ -60,7 +60,7 @@ foreach (Chunk chunk in tileSystem.Chunks) {
     // Skip missing chunk!
     if (chunk == null) {
         continue;
-	}
+    }
 
     foreach (TileData tile in chunk.tiles) {
         // Skip empty tiles in chunk. When accessing tiles
@@ -68,7 +68,7 @@ foreach (Chunk chunk in tileSystem.Chunks) {
         // tile is empty.
         if (tile == null || tile.Empty) {
             continue;
-		}
+        }
 
         // Do something with tile!
     }
