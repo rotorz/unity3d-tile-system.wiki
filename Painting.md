@@ -2,6 +2,9 @@
 
 <sup>[[Home]]</sup>
 
+2D and 3D tiles can be painted using a range of tools including a paint brush, line tool,
+rectangle tool, and more!
+
 [[img/painting/painting-overview.jpg|Tile system with paint tool selected.]]
 
 

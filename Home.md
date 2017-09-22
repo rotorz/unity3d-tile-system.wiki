@@ -27,7 +27,8 @@ alongside one another using brushes. Tiles are automatically aligned and oriente
 tile system upon being painted.
 
 - **[[Painting]]**<br/>
-  [[img/painting/painting-overview.jpg|Tile system with paint tool selected.]]
+  2D and 3D tiles can be painted using a range of tools including a paint brush, line tool,
+rectangle tool, and more!
 
 - **[[Brushes]]**<br/>
   A brush is an asset which can be created and designed using the 'rotorz/unity3d-tile-system'
