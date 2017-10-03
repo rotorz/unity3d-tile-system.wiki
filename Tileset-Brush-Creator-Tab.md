@@ -110,4 +110,4 @@ Flags
 tiles. The same selection of properties will be applied to each created brush.
 
 
-<sub>Source: [topics/Tileset-Brush-Creator-Tab.md](https://github.com/kruncher/test/blob/master/docs/topics/Tileset-Brush-Creator-Tab.md)</sub>
+<sub>Source: [topics/Tileset-Brush-Creator-Tab.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tileset-Brush-Creator-Tab.md)</sub>

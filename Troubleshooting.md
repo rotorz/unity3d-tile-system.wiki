@@ -59,4 +59,4 @@ tile systems.
   Brush asset files will be empty if Unity crashes before asset files are saved successfully.
 
 
-<sub>Source: [topics/Troubleshooting.md](https://github.com/kruncher/test/blob/master/docs/topics/Troubleshooting.md)</sub>
+<sub>Source: [topics/Troubleshooting.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Troubleshooting.md)</sub>

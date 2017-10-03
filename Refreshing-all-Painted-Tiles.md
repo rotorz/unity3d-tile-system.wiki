@@ -60,4 +60,4 @@ have no immediate effect on previously painted tiles.
 tile systems.
 
 
-<sub>Source: [topics/Refreshing-all-Painted-Tiles.md](https://github.com/kruncher/test/blob/master/docs/topics/Refreshing-all-Painted-Tiles.md)</sub>
+<sub>Source: [topics/Refreshing-all-Painted-Tiles.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Refreshing-all-Painted-Tiles.md)</sub>

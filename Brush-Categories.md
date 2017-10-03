@@ -34,4 +34,4 @@ asset using the **Inspector**.
 asset using the **Inspector**.
 
 
-<sub>Source: [topics/Brush-Categories.md](https://github.com/kruncher/test/blob/master/docs/topics/Brush-Categories.md)</sub>
+<sub>Source: [topics/Brush-Categories.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Brush-Categories.md)</sub>

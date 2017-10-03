@@ -156,4 +156,4 @@ inside your application data directory which varies according to operating syste
 <br/>[[&lt; Previous Page|Designer Keyboard Shortcuts]] | [[Next Page &gt;|Tile Systems]]
 
 
-<sub>Source: [topics/User-Preferences.md](https://github.com/kruncher/test/blob/master/docs/topics/User-Preferences.md)</sub>
+<sub>Source: [topics/User-Preferences.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/User-Preferences.md)</sub>

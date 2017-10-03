@@ -52,4 +52,4 @@ avoid adding unnecessary colliders.
   Autotile brushes can be created using the brush creator interface of the tileset designer.
 
 
-<sub>Source: [topics/Autotile-Brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Autotile-Brushes.md)</sub>
+<sub>Source: [topics/Autotile-Brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Autotile-Brushes.md)</sub>

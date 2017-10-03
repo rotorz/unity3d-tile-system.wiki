@@ -143,4 +143,4 @@ implemented which provides support for [PoolManager by Path-o-logical Games].
 <br/>[[&lt; Previous Page|Creating a Tile System Dynamically]] | [[Next Page &gt;|Accessing Tiles]]
 
 
-<sub>Source: [topics/Painting-at-Runtime.md](https://github.com/kruncher/test/blob/master/docs/topics/Painting-at-Runtime.md)</sub>
+<sub>Source: [topics/Painting-at-Runtime.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Painting-at-Runtime.md)</sub>

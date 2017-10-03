@@ -34,4 +34,4 @@ interface and then used to paint tiles onto tile systems. There are several type
 each with the ability to paint different kinds of tiles.
 
 
-<sub>Source: [topics/Brush-Designer.md](https://github.com/kruncher/test/blob/master/docs/topics/Brush-Designer.md)</sub>
+<sub>Source: [topics/Brush-Designer.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Brush-Designer.md)</sub>

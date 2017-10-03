@@ -38,4 +38,4 @@ whilst other specialized properties are specific to certain brush types.
 whether they are procedural.
 
 
-<sub>Source: [topics/Autotile-Brush-Properties.md](https://github.com/kruncher/test/blob/master/docs/topics/Autotile-Brush-Properties.md)</sub>
+<sub>Source: [topics/Autotile-Brush-Properties.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Autotile-Brush-Properties.md)</sub>

@@ -21,4 +21,4 @@ for *Munchy Bunny!*
 <br/>[[&lt; Previous Page|Oriented Brushes]] | [[Next Page &gt;|Variation Weights]]
 
 
-<sub>Source: [topics/What-is-an-Orientation.md](https://github.com/kruncher/test/blob/master/docs/topics/What-is-an-Orientation.md)</sub>
+<sub>Source: [topics/What-is-an-Orientation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/What-is-an-Orientation.md)</sub>

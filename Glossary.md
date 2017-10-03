@@ -87,4 +87,4 @@ Variation
 <br/>[[&lt; Previous Page|Brush asset appears to be missing or broken]] | [[Next Page &gt;|Table of Contents]]
 
 
-<sub>Source: [topics/Glossary.md](https://github.com/kruncher/test/blob/master/docs/topics/Glossary.md)</sub>
+<sub>Source: [topics/Glossary.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Glossary.md)</sub>

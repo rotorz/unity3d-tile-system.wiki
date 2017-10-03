@@ -54,4 +54,4 @@ Your brush should then be listed as a master brush.
 <br/>[[&lt; Previous Page|Master Brushes]] | [[Next Page &gt;|Hiding a Brush]]
 
 
-<sub>Source: [topics/Creating-a-Master-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-a-Master-Brush.md)</sub>
+<sub>Source: [topics/Creating-a-Master-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-a-Master-Brush.md)</sub>

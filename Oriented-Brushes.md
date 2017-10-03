@@ -70,4 +70,4 @@ orientation.
 whilst dragging it.
 
 
-<sub>Source: [topics/Oriented-Brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Oriented-Brushes.md)</sub>
+<sub>Source: [topics/Oriented-Brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Oriented-Brushes.md)</sub>

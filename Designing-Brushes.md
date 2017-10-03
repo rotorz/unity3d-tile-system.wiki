@@ -35,4 +35,4 @@ brushes but with different materials. This can be a massive time saver when work
 oriented brushes.
 
 
-<sub>Source: [topics/Designing-Brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Designing-Brushes.md)</sub>
+<sub>Source: [topics/Designing-Brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Designing-Brushes.md)</sub>

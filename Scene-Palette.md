@@ -91,4 +91,4 @@ the standard hierarchy window.
 <br/>[[&lt; Previous Page|Tool Palette]] | [[Next Page &gt;|Brush Palette]]
 
 
-<sub>Source: [topics/Scene-Palette.md](https://github.com/kruncher/test/blob/master/docs/topics/Scene-Palette.md)</sub>
+<sub>Source: [topics/Scene-Palette.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Scene-Palette.md)</sub>

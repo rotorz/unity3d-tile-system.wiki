@@ -37,4 +37,4 @@ by clicking [[img/tile-system/icon-chunk-toggle.png|]].
 <br/>[[&lt; Previous Page|Position, Rotate and Scale]] | [[Next Page &gt;|Changing Cell Size]]
 
 
-<sub>Source: [topics/Using-the-Tile-System-Inspector.md](https://github.com/kruncher/test/blob/master/docs/topics/Using-the-Tile-System-Inspector.md)</sub>
+<sub>Source: [topics/Using-the-Tile-System-Inspector.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Using-the-Tile-System-Inspector.md)</sub>

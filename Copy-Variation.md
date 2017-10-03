@@ -27,4 +27,4 @@ whilst dragging it.
 <br/>[[&lt; Previous Page|Reorder Variation]] | [[Next Page &gt;|Alias Brushes]]
 
 
-<sub>Source: [topics/Copy-Variation.md](https://github.com/kruncher/test/blob/master/docs/topics/Copy-Variation.md)</sub>
+<sub>Source: [topics/Copy-Variation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Copy-Variation.md)</sub>

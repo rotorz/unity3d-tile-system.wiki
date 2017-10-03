@@ -61,4 +61,4 @@ subdivided into 4 sub-tiles to form an output atlas of 47 tiles.
 <br/>[[&lt; Previous Page|Autotile Tilesets]] | [[Next Page &gt;|Autotile Expansion]]
 
 
-<sub>Source: [topics/Autotile-Artwork.md](https://github.com/kruncher/test/blob/master/docs/topics/Autotile-Artwork.md)</sub>
+<sub>Source: [topics/Autotile-Artwork.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Autotile-Artwork.md)</sub>

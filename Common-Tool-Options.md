@@ -87,4 +87,4 @@ is selected. Nozzle area is highlighted when painting like illustrated below:
 <br/>[[&lt; Previous Page|Tools]] | [[Next Page &gt;|Deactivate Tool]]
 
 
-<sub>Source: [topics/Common-Tool-Options.md](https://github.com/kruncher/test/blob/master/docs/topics/Common-Tool-Options.md)</sub>
+<sub>Source: [topics/Common-Tool-Options.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Common-Tool-Options.md)</sub>

@@ -62,4 +62,4 @@ and edge correction method. Tilesets are created using the **Tileset** section t
 Brushes can be created in batches by selected multiple tiles.
 
 
-<sub>Source: [topics/Creating-Tileset-Brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-Tileset-Brushes.md)</sub>
+<sub>Source: [topics/Creating-Tileset-Brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-Tileset-Brushes.md)</sub>

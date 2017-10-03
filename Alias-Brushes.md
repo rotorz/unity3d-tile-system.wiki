@@ -35,4 +35,4 @@ targeted making it possible to override specialized aspects of target brush.
 via context menu of target brush.
 
 
-<sub>Source: [topics/Alias-Brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Alias-Brushes.md)</sub>
+<sub>Source: [topics/Alias-Brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Alias-Brushes.md)</sub>

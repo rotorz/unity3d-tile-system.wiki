@@ -36,4 +36,4 @@ should be refreshed so that they are replaced with procedural tiles instead.
 <br/>[[&lt; Previous Page|Changing Atlas Texture]] | [[Next Page &gt;|Deleting a Tileset]]
 
 
-<sub>Source: [topics/Cleanup-Unused-Meshes.md](https://github.com/kruncher/test/blob/master/docs/topics/Cleanup-Unused-Meshes.md)</sub>
+<sub>Source: [topics/Cleanup-Unused-Meshes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Cleanup-Unused-Meshes.md)</sub>

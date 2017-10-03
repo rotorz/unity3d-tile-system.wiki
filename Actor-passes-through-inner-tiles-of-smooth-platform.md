@@ -43,4 +43,4 @@ colliders in brushes. The fewer colliders the better!
 <br/>[[&lt; Previous Page|Build error when attempting to merge tile meshes]] | [[Next Page &gt;|Tiles not positioned, rotated or scaled as expected]]
 
 
-<sub>Source: [topics/Actor-passes-through-inner-tiles-of-smooth-platform.md](https://github.com/kruncher/test/blob/master/docs/topics/Actor-passes-through-inner-tiles-of-smooth-platform.md)</sub>
+<sub>Source: [topics/Actor-passes-through-inner-tiles-of-smooth-platform.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Actor-passes-through-inner-tiles-of-smooth-platform.md)</sub>

@@ -19,4 +19,4 @@ edit mode. The small red wireframe cube highlights the active tile when painting
 <br/>[[&lt; Previous Page|Deleting a Preset]] | [[Next Page &gt;|Using the Tile System Inspector]]
 
 
-<sub>Source: [topics/Position,-Rotate-and-Scale.md](https://github.com/kruncher/test/blob/master/docs/topics/Position,-Rotate-and-Scale.md)</sub>
+<sub>Source: [topics/Position,-Rotate-and-Scale.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Position,-Rotate-and-Scale.md)</sub>

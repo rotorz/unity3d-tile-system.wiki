@@ -22,4 +22,4 @@ designer window. These shortcuts will only work if the designer window is focuse
 <br/>[[&lt; Previous Page|Selection History]] | [[Next Page &gt;|User Preferences]]
 
 
-<sub>Source: [topics/Designer-Keyboard-Shortcuts.md](https://github.com/kruncher/test/blob/master/docs/topics/Designer-Keyboard-Shortcuts.md)</sub>
+<sub>Source: [topics/Designer-Keyboard-Shortcuts.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Designer-Keyboard-Shortcuts.md)</sub>

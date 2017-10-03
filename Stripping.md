@@ -138,4 +138,4 @@ and can be stripped to save memory.
 <br/>[[&lt; Previous Page|Smoothing]] | [[Next Page &gt;|Tile System Build Options]]
 
 
-<sub>Source: [topics/Stripping.md](https://github.com/kruncher/test/blob/master/docs/topics/Stripping.md)</sub>
+<sub>Source: [topics/Stripping.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Stripping.md)</sub>

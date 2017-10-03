@@ -23,4 +23,4 @@ you will experience a number of errors including `NullReferenceException` except
 <br/>[[&lt; Previous Page|Runtime Scripting]] | [[Next Page &gt;|Creating a Tile System Dynamically]]
 
 
-<sub>Source: [topics/Consequences-of-Stripping.md](https://github.com/kruncher/test/blob/master/docs/topics/Consequences-of-Stripping.md)</sub>
+<sub>Source: [topics/Consequences-of-Stripping.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Consequences-of-Stripping.md)</sub>

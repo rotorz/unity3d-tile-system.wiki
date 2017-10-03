@@ -56,4 +56,4 @@ scene should be retained so that you can make changes and then rebuild.
 <br/>[[&lt; Previous Page|Building Prefab from Tile System]] | [[Next Page &gt;|Painting]]
 
 
-<sub>Source: [topics/Building-Entire-Scene.md](https://github.com/kruncher/test/blob/master/docs/topics/Building-Entire-Scene.md)</sub>
+<sub>Source: [topics/Building-Entire-Scene.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Building-Entire-Scene.md)</sub>

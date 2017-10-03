@@ -19,4 +19,4 @@ Hold **Shift** key to draw a straight line horizontally or vertically.
 <br/>[[&lt; Previous Page|Picker Tool]] | [[Next Page &gt;|Rectangle Tool]]
 
 
-<sub>Source: [topics/Line-Tool.md](https://github.com/kruncher/test/blob/master/docs/topics/Line-Tool.md)</sub>
+<sub>Source: [topics/Line-Tool.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Line-Tool.md)</sub>

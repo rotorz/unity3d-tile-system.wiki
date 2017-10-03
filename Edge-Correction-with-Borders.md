@@ -54,4 +54,4 @@ Standalone sprite-like tiles can be surrounded by a border of transparent pixels
 <br/>[[&lt; Previous Page|Without Edge Correction]] | [[Next Page &gt;|Edge Correction with Delta and UV Inset]]
 
 
-<sub>Source: [topics/Edge-Correction-with-Borders.md](https://github.com/kruncher/test/blob/master/docs/topics/Edge-Correction-with-Borders.md)</sub>
+<sub>Source: [topics/Edge-Correction-with-Borders.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Edge-Correction-with-Borders.md)</sub>

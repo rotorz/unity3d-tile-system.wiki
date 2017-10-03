@@ -19,4 +19,4 @@ borders when tiles are viewed closely with bilinear or trilinear filtering.
 <br/>[[&lt; Previous Page|Edge Correction with Borders]] | [[Next Page &gt;|Procedural and Non Procedural Tiles]]
 
 
-<sub>Source: [topics/Edge-Correction-with-Delta-and-UV-Inset.md](https://github.com/kruncher/test/blob/master/docs/topics/Edge-Correction-with-Delta-and-UV-Inset.md)</sub>
+<sub>Source: [topics/Edge-Correction-with-Delta-and-UV-Inset.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Edge-Correction-with-Delta-and-UV-Inset.md)</sub>

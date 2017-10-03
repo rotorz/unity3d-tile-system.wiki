@@ -12,4 +12,4 @@ conveniently accessed via a drop-down menu.
 <br/>[[&lt; Previous Page|Locking the Designer]] | [[Next Page &gt;|Designer Keyboard Shortcuts]]
 
 
-<sub>Source: [topics/Selection-History.md](https://github.com/kruncher/test/blob/master/docs/topics/Selection-History.md)</sub>
+<sub>Source: [topics/Selection-History.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Selection-History.md)</sub>

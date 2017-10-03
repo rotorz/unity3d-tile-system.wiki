@@ -73,4 +73,4 @@ with the tile pixels when filtering or mip-mapping is used.
 by a small amount; half a texel tends to be quite effective.
 
 
-<sub>Source: [topics/Edge-Correction.md](https://github.com/kruncher/test/blob/master/docs/topics/Edge-Correction.md)</sub>
+<sub>Source: [topics/Edge-Correction.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Edge-Correction.md)</sub>

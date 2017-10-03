@@ -147,4 +147,4 @@ or secondary brush and begins painting if tool is not already selected.
   Brushes can be organized into categories so that they are easier to browse when painting.
 
 
-<sub>Source: [topics/Brush-Palette.md](https://github.com/kruncher/test/blob/master/docs/topics/Brush-Palette.md)</sub>
+<sub>Source: [topics/Brush-Palette.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Brush-Palette.md)</sub>

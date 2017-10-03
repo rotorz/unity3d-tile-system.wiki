@@ -69,4 +69,4 @@ almost certainly benefit at runtime from optimized tile systems!
 <br/>[[&lt; Previous Page|Tiles not positioned, rotated or scaled as expected]] | [[Next Page &gt;|Visual 'glitches' between tiles]]
 
 
-<sub>Source: [topics/Editor-performs-slowly-with-lots-of-tiles.md](https://github.com/kruncher/test/blob/master/docs/topics/Editor-performs-slowly-with-lots-of-tiles.md)</sub>
+<sub>Source: [topics/Editor-performs-slowly-with-lots-of-tiles.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Editor-performs-slowly-with-lots-of-tiles.md)</sub>

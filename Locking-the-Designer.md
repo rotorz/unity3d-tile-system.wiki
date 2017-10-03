@@ -22,4 +22,4 @@ Click lock icon when brush or tileset is shown in designer to toggle:
 <br/>[[&lt; Previous Page|Showing Tileset in Designer]] | [[Next Page &gt;|Selection History]]
 
 
-<sub>Source: [topics/Locking-the-Designer.md](https://github.com/kruncher/test/blob/master/docs/topics/Locking-the-Designer.md)</sub>
+<sub>Source: [topics/Locking-the-Designer.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Locking-the-Designer.md)</sub>

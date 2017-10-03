@@ -50,4 +50,4 @@ conveniently accessed via a drop-down menu.
 designer window. These shortcuts will only work if the designer window is focused.
 
 
-<sub>Source: [topics/Designer-Window.md](https://github.com/kruncher/test/blob/master/docs/topics/Designer-Window.md)</sub>
+<sub>Source: [topics/Designer-Window.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Designer-Window.md)</sub>

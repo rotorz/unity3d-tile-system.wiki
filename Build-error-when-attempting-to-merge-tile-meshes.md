@@ -65,4 +65,4 @@ your problem:
 <br/>[[&lt; Previous Page|Chunk size too large for procedural mesh]] | [[Next Page &gt;|Actor passes through inner tiles of smooth platform]]
 
 
-<sub>Source: [topics/Build-error-when-attempting-to-merge-tile-meshes.md](https://github.com/kruncher/test/blob/master/docs/topics/Build-error-when-attempting-to-merge-tile-meshes.md)</sub>
+<sub>Source: [topics/Build-error-when-attempting-to-merge-tile-meshes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Build-error-when-attempting-to-merge-tile-meshes.md)</sub>

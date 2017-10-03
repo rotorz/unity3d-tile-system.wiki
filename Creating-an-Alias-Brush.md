@@ -41,4 +41,4 @@ You should then see something like the following:
 <br/>[[&lt; Previous Page|Overriding Properties]] | [[Next Page &gt;|Empty Brushes]]
 
 
-<sub>Source: [topics/Creating-an-Alias-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-an-Alias-Brush.md)</sub>
+<sub>Source: [topics/Creating-an-Alias-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-an-Alias-Brush.md)</sub>

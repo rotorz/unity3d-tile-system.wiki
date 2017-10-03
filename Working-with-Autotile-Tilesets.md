@@ -37,4 +37,4 @@ artwork. Previously painted tiles will be updated automatically to reflect such 
 tileset designer. Changes will be applied to previously painted tiles.
 
 
-<sub>Source: [topics/Working-with-Autotile-Tilesets.md](https://github.com/kruncher/test/blob/master/docs/topics/Working-with-Autotile-Tilesets.md)</sub>
+<sub>Source: [topics/Working-with-Autotile-Tilesets.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Working-with-Autotile-Tilesets.md)</sub>

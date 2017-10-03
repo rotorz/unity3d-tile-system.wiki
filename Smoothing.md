@@ -21,4 +21,4 @@ system is built.
 <br/>[[&lt; Previous Page|Vertex Snapping]] | [[Next Page &gt;|Stripping]]
 
 
-<sub>Source: [topics/Smoothing.md](https://github.com/kruncher/test/blob/master/docs/topics/Smoothing.md)</sub>
+<sub>Source: [topics/Smoothing.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Smoothing.md)</sub>

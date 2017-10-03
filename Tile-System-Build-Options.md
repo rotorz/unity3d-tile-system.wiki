@@ -132,4 +132,4 @@ Include tiles flagged as solid
 <br/>[[&lt; Previous Page|Stripping]] | [[Next Page &gt;|Tile System Runtime Options]]
 
 
-<sub>Source: [topics/Tile-System-Build-Options.md](https://github.com/kruncher/test/blob/master/docs/topics/Tile-System-Build-Options.md)</sub>
+<sub>Source: [topics/Tile-System-Build-Options.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tile-System-Build-Options.md)</sub>

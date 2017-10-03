@@ -35,4 +35,4 @@ would like to navigate to from the popup menu:
 using the tileset designer. Tileset brushes can then be created using the tileset designer.
 
 
-<sub>Source: [topics/Lookup-Tileset-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Lookup-Tileset-Brush.md)</sub>
+<sub>Source: [topics/Lookup-Tileset-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Lookup-Tileset-Brush.md)</sub>

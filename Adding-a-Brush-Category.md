@@ -24,4 +24,4 @@ asset using the **Inspector**.
 <br/>[[&lt; Previous Page|Brush Categories]] | [[Next Page &gt;|Removing a Brush Category]]
 
 
-<sub>Source: [topics/Adding-a-Brush-Category.md](https://github.com/kruncher/test/blob/master/docs/topics/Adding-a-Brush-Category.md)</sub>
+<sub>Source: [topics/Adding-a-Brush-Category.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Adding-a-Brush-Category.md)</sub>

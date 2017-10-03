@@ -42,4 +42,4 @@ brush basis where necessary.
 possible to regenerate the atlas texture from the input autotile artwork.
 
 
-<sub>Source: [topics/Changing-Atlas-Texture.md](https://github.com/kruncher/test/blob/master/docs/topics/Changing-Atlas-Texture.md)</sub>
+<sub>Source: [topics/Changing-Atlas-Texture.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Changing-Atlas-Texture.md)</sub>

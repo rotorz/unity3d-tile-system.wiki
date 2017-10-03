@@ -67,4 +67,4 @@ Order in sorting layer to use for procedural tileset meshes.
 <br/>[[&lt; Previous Page|Tile System Build Options]] | [[Next Page &gt;|Building Prefab from Tile System]]
 
 
-<sub>Source: [topics/Tile-System-Runtime-Options.md](https://github.com/kruncher/test/blob/master/docs/topics/Tile-System-Runtime-Options.md)</sub>
+<sub>Source: [topics/Tile-System-Runtime-Options.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tile-System-Runtime-Options.md)</sub>

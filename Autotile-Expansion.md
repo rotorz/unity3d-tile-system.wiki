@@ -12,4 +12,4 @@ the effects of edge bleeding.
 <br/>[[&lt; Previous Page|Autotile Artwork]] | [[Next Page &gt;|Working with Autotile Tilesets]]
 
 
-<sub>Source: [topics/Autotile-Expansion.md](https://github.com/kruncher/test/blob/master/docs/topics/Autotile-Expansion.md)</sub>
+<sub>Source: [topics/Autotile-Expansion.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Autotile-Expansion.md)</sub>

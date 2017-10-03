@@ -16,4 +16,4 @@ Or use one of the following keyboard shortcuts:
 <br/>[[&lt; Previous Page|Common Tool Options]] | [[Next Page &gt;|Paint Tool]]
 
 
-<sub>Source: [topics/Deactivate-Tool.md](https://github.com/kruncher/test/blob/master/docs/topics/Deactivate-Tool.md)</sub>
+<sub>Source: [topics/Deactivate-Tool.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Deactivate-Tool.md)</sub>

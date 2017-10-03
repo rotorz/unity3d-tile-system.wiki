@@ -33,4 +33,4 @@ Atlas material is using a fully opaque shader.
 <br/>[[&lt; Previous Page|Poor texture alignment in tileset brushes]] | [[Next Page &gt;|Updated tileset not reflected]]
 
 
-<sub>Source: [topics/Transparency-not-working-with-tileset-brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Transparency-not-working-with-tileset-brushes.md)</sub>
+<sub>Source: [topics/Transparency-not-working-with-tileset-brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Transparency-not-working-with-tileset-brushes.md)</sub>

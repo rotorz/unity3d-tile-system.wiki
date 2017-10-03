@@ -30,4 +30,4 @@ Editor Windows | Brushes**.
 <br/>[[&lt; Previous Page|Lookup Tileset Brush]] | [[Next Page &gt;|Showing Tileset in Designer]]
 
 
-<sub>Source: [topics/Showing-Brush-in-Designer.md](https://github.com/kruncher/test/blob/master/docs/topics/Showing-Brush-in-Designer.md)</sub>
+<sub>Source: [topics/Showing-Brush-in-Designer.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Showing-Brush-in-Designer.md)</sub>

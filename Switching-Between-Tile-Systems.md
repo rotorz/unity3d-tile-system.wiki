@@ -36,4 +36,4 @@ specific tile systems. Please refer to the Unity documentation for further detai
 <br/>[[&lt; Previous Page|Plop Tool]] | [[Next Page &gt;|Status Panel]]
 
 
-<sub>Source: [topics/Switching-Between-Tile-Systems.md](https://github.com/kruncher/test/blob/master/docs/topics/Switching-Between-Tile-Systems.md)</sub>
+<sub>Source: [topics/Switching-Between-Tile-Systems.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Switching-Between-Tile-Systems.md)</sub>

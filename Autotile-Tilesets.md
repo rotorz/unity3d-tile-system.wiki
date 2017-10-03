@@ -38,4 +38,4 @@ tiles based upon their orientation with surrounding tiles. Autotile brushes are 
 to paint procedural tiles.
 
 
-<sub>Source: [topics/Autotile-Tilesets.md](https://github.com/kruncher/test/blob/master/docs/topics/Autotile-Tilesets.md)</sub>
+<sub>Source: [topics/Autotile-Tilesets.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Autotile-Tilesets.md)</sub>

@@ -39,4 +39,4 @@ The maximum chunk size for tile systems that contain procedural tiles has an are
 when optimizing your scenes.
 
 
-<sub>Source: [topics/Chunk-size-too-large-for-procedural-mesh.md](https://github.com/kruncher/test/blob/master/docs/topics/Chunk-size-too-large-for-procedural-mesh.md)</sub>
+<sub>Source: [topics/Chunk-size-too-large-for-procedural-mesh.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Chunk-size-too-large-for-procedural-mesh.md)</sub>

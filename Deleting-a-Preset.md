@@ -46,4 +46,4 @@ Preset should have been removed with the default preset selected.
 <br/>[[&lt; Previous Page|Modifying a Preset]] | [[Next Page &gt;|Position, Rotate and Scale]]
 
 
-<sub>Source: [topics/Deleting-a-Preset.md](https://github.com/kruncher/test/blob/master/docs/topics/Deleting-a-Preset.md)</sub>
+<sub>Source: [topics/Deleting-a-Preset.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Deleting-a-Preset.md)</sub>

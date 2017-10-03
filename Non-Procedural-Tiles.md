@@ -18,4 +18,4 @@ chunk basis when building a tile system; see [Optimization].
 <br/>[[&lt; Previous Page|Procedural Tiles]] | [[Next Page &gt;|Default Tileset Procedural Setting]]
 
 
-<sub>Source: [topics/Non-Procedural-Tiles.md](https://github.com/kruncher/test/blob/master/docs/topics/Non-Procedural-Tiles.md)</sub>
+<sub>Source: [topics/Non-Procedural-Tiles.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Non-Procedural-Tiles.md)</sub>

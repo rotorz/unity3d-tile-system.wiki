@@ -29,4 +29,4 @@ Package can also be selected when first creating a project:
 <br/>[[&lt; Previous Page|Key Features]] | [[Next Page &gt;|Project Workflow]]
 
 
-<sub>Source: [topics/Installation.md](https://github.com/kruncher/test/blob/master/docs/topics/Installation.md)</sub>
+<sub>Source: [topics/Installation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Installation.md)</sub>

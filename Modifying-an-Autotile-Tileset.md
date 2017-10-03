@@ -32,4 +32,4 @@ in case you accidentally lose them.
 <br/>[[&lt; Previous Page|Regenerate from Autotile Artwork]] | [[Next Page &gt;|Autotile Brushes]]
 
 
-<sub>Source: [topics/Modifying-an-Autotile-Tileset.md](https://github.com/kruncher/test/blob/master/docs/topics/Modifying-an-Autotile-Tileset.md)</sub>
+<sub>Source: [topics/Modifying-an-Autotile-Tileset.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Modifying-an-Autotile-Tileset.md)</sub>

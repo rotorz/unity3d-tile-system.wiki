@@ -48,4 +48,4 @@ references the attached game object when applicable. Tiles can be accessed via t
 system component or on a per-chunk basis.
 
 
-<sub>Source: [topics/Runtime-Scripting.md](https://github.com/kruncher/test/blob/master/docs/topics/Runtime-Scripting.md)</sub>
+<sub>Source: [topics/Runtime-Scripting.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Runtime-Scripting.md)</sub>

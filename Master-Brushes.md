@@ -36,4 +36,4 @@ access via the brush's context menu.
 "TileBrushes/Master" folder somewhere within your project.
 
 
-<sub>Source: [topics/Master-Brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Master-Brushes.md)</sub>
+<sub>Source: [topics/Master-Brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Master-Brushes.md)</sub>

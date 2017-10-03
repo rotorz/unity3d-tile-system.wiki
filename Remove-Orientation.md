@@ -33,4 +33,4 @@ you must first mark another orientation as the default.
 <br/>[[&lt; Previous Page|Set Default Orientation]] | [[Next Page &gt;|Add Variation]]
 
 
-<sub>Source: [topics/Remove-Orientation.md](https://github.com/kruncher/test/blob/master/docs/topics/Remove-Orientation.md)</sub>
+<sub>Source: [topics/Remove-Orientation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Remove-Orientation.md)</sub>

@@ -40,4 +40,4 @@ easily:
 <br/>[[&lt; Previous Page|Deactivate Tool]] | [[Next Page &gt;|Cycle Tool]]
 
 
-<sub>Source: [topics/Paint-Tool.md](https://github.com/kruncher/test/blob/master/docs/topics/Paint-Tool.md)</sub>
+<sub>Source: [topics/Paint-Tool.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Paint-Tool.md)</sub>

@@ -45,4 +45,4 @@ You should then see something like the following:
 <br/>[[&lt; Previous Page|Hiding a Brush]] | [[Next Page &gt;|Deleting a Brush]]
 
 
-<sub>Source: [topics/Duplicating-a-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Duplicating-a-Brush.md)</sub>
+<sub>Source: [topics/Duplicating-a-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Duplicating-a-Brush.md)</sub>

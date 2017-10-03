@@ -40,4 +40,4 @@ orientation and can cause issues when optimizing tile systems.
 <br/>[[&lt; Previous Page|Duplicating a Brush]] | [[Next Page &gt;|Tilesets]]
 
 
-<sub>Source: [topics/Deleting-a-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Deleting-a-Brush.md)</sub>
+<sub>Source: [topics/Deleting-a-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Deleting-a-Brush.md)</sub>

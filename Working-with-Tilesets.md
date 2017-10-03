@@ -67,4 +67,4 @@ using the tileset designer interface. Tiles that have been painted using a delet
 will become damaged.
 
 
-<sub>Source: [topics/Working-with-Tilesets.md](https://github.com/kruncher/test/blob/master/docs/topics/Working-with-Tilesets.md)</sub>
+<sub>Source: [topics/Working-with-Tilesets.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Working-with-Tilesets.md)</sub>

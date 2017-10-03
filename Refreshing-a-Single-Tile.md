@@ -32,4 +32,4 @@ Tile will have been refreshed.
 have no immediate effect on previously painted tiles.
 
 
-<sub>Source: [topics/Refreshing-a-Single-Tile.md](https://github.com/kruncher/test/blob/master/docs/topics/Refreshing-a-Single-Tile.md)</sub>
+<sub>Source: [topics/Refreshing-a-Single-Tile.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Refreshing-a-Single-Tile.md)</sub>

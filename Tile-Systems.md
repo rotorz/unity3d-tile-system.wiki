@@ -65,4 +65,4 @@ reduce the number of draw calls which can be particularly beneficial when target
 platforms.
 
 
-<sub>Source: [topics/Tile-Systems.md](https://github.com/kruncher/test/blob/master/docs/topics/Tile-Systems.md)</sub>
+<sub>Source: [topics/Tile-Systems.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tile-Systems.md)</sub>

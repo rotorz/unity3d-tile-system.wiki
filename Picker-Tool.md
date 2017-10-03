@@ -30,4 +30,4 @@ tile and then automatically switch to the paint tool.
 <br/>[[&lt; Previous Page|Fill Tool]] | [[Next Page &gt;|Line Tool]]
 
 
-<sub>Source: [topics/Picker-Tool.md](https://github.com/kruncher/test/blob/master/docs/topics/Picker-Tool.md)</sub>
+<sub>Source: [topics/Picker-Tool.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Picker-Tool.md)</sub>

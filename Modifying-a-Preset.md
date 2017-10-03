@@ -45,4 +45,4 @@ Preset should have been updated with new parameters.
 <br/>[[&lt; Previous Page|Creating a Preset]] | [[Next Page &gt;|Deleting a Preset]]
 
 
-<sub>Source: [topics/Modifying-a-Preset.md](https://github.com/kruncher/test/blob/master/docs/topics/Modifying-a-Preset.md)</sub>
+<sub>Source: [topics/Modifying-a-Preset.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Modifying-a-Preset.md)</sub>

@@ -40,4 +40,4 @@ functionality of 'rotorz/unity3d-tile-system'. The user preferences window also 
 button allowing you to restore the default values.
 
 
-<sub>Source: [topics/User-Interface.md](https://github.com/kruncher/test/blob/master/docs/topics/User-Interface.md)</sub>
+<sub>Source: [topics/User-Interface.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/User-Interface.md)</sub>

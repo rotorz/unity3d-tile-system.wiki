@@ -19,4 +19,4 @@ using the brush designer.
 <br/>[[&lt; Previous Page|Add Variation]] | [[Next Page &gt;|Looking up a Variation]]
 
 
-<sub>Source: [topics/Remove-Variation.md](https://github.com/kruncher/test/blob/master/docs/topics/Remove-Variation.md)</sub>
+<sub>Source: [topics/Remove-Variation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Remove-Variation.md)</sub>

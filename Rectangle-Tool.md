@@ -29,4 +29,4 @@ left or right mouse button pressed.
 <br/>[[&lt; Previous Page|Line Tool]] | [[Next Page &gt;|Spray Tool]]
 
 
-<sub>Source: [topics/Rectangle-Tool.md](https://github.com/kruncher/test/blob/master/docs/topics/Rectangle-Tool.md)</sub>
+<sub>Source: [topics/Rectangle-Tool.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Rectangle-Tool.md)</sub>

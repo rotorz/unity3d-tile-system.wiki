@@ -99,4 +99,4 @@ original non-optimized tile system.
 <br/>[[&lt; Previous Page|Troubleshooting]] | [[Next Page &gt;|Changes not reflected when brush is modified]]
 
 
-<sub>Source: [topics/Unable-to-paint-on-tile-system.md](https://github.com/kruncher/test/blob/master/docs/topics/Unable-to-paint-on-tile-system.md)</sub>
+<sub>Source: [topics/Unable-to-paint-on-tile-system.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Unable-to-paint-on-tile-system.md)</sub>

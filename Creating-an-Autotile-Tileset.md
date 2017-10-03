@@ -68,4 +68,4 @@ use your new tileset.
   Autotile brushes can be created using the brush creator interface of the tileset designer.
 
 
-<sub>Source: [topics/Creating-an-Autotile-Tileset.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-an-Autotile-Tileset.md)</sub>
+<sub>Source: [topics/Creating-an-Autotile-Tileset.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-an-Autotile-Tileset.md)</sub>

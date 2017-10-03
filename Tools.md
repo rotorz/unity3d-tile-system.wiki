@@ -58,4 +58,4 @@ left or right mouse button pressed.
 but does not assign to data structure of tile system.
 
 
-<sub>Source: [topics/Tools.md](https://github.com/kruncher/test/blob/master/docs/topics/Tools.md)</sub>
+<sub>Source: [topics/Tools.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tools.md)</sub>

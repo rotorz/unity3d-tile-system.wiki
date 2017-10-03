@@ -28,4 +28,4 @@ this issue.
 <br/>[[&lt; Previous Page|Updated tileset not reflected]] | [[Next Page &gt;|Glossary]]
 
 
-<sub>Source: [topics/Brush-asset-appears-to-be-missing-or-broken.md](https://github.com/kruncher/test/blob/master/docs/topics/Brush-asset-appears-to-be-missing-or-broken.md)</sub>
+<sub>Source: [topics/Brush-asset-appears-to-be-missing-or-broken.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Brush-asset-appears-to-be-missing-or-broken.md)</sub>

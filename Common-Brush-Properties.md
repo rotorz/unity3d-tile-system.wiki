@@ -82,4 +82,4 @@ selecting **Manage Categories** from the popup menu (see [Brush Categories]).
 <br/>[[&lt; Previous Page|Removing a Brush Category]] | [[Next Page &gt;|Extended Properties]]
 
 
-<sub>Source: [topics/Common-Brush-Properties.md](https://github.com/kruncher/test/blob/master/docs/topics/Common-Brush-Properties.md)</sub>
+<sub>Source: [topics/Common-Brush-Properties.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Common-Brush-Properties.md)</sub>

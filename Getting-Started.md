@@ -41,4 +41,4 @@ entrance point to this extension and provides access to various commands and oth
 interfaces.
 
 
-<sub>Source: [topics/Getting-Started.md](https://github.com/kruncher/test/blob/master/docs/topics/Getting-Started.md)</sub>
+<sub>Source: [topics/Getting-Started.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Getting-Started.md)</sub>

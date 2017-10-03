@@ -45,4 +45,4 @@ Ensure that **Inspector** is shown by selecting **Window | Inspector**.
 maximum number of vertices has been exceeded.
 
 
-<sub>Source: [topics/Changing-the-Chunk-Size.md](https://github.com/kruncher/test/blob/master/docs/topics/Changing-the-Chunk-Size.md)</sub>
+<sub>Source: [topics/Changing-the-Chunk-Size.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Changing-the-Chunk-Size.md)</sub>

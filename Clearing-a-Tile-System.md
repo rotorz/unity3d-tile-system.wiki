@@ -30,4 +30,4 @@ Ensure that **Inspector** window is shown by selecting **Window | Inspector**.
 <br/>[[&lt; Previous Page|Repairing a Tile System]] | [[Next Page &gt;|Tile System Optimization]]
 
 
-<sub>Source: [topics/Clearing-a-Tile-System.md](https://github.com/kruncher/test/blob/master/docs/topics/Clearing-a-Tile-System.md)</sub>
+<sub>Source: [topics/Clearing-a-Tile-System.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Clearing-a-Tile-System.md)</sub>

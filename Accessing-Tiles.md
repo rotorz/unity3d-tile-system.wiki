@@ -79,4 +79,4 @@ foreach (Chunk chunk in tileSystem.Chunks) {
 <br/>[[&lt; Previous Page|Painting at Runtime]] | [[Next Page &gt;|Editor Scripting]]
 
 
-<sub>Source: [topics/Accessing-Tiles.md](https://github.com/kruncher/test/blob/master/docs/topics/Accessing-Tiles.md)</sub>
+<sub>Source: [topics/Accessing-Tiles.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Accessing-Tiles.md)</sub>

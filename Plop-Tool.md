@@ -92,4 +92,4 @@ plop objects on top of one another.
 <br/>[[&lt; Previous Page|Spray Tool]] | [[Next Page &gt;|Switching Between Tile Systems]]
 
 
-<sub>Source: [topics/Plop-Tool.md](https://github.com/kruncher/test/blob/master/docs/topics/Plop-Tool.md)</sub>
+<sub>Source: [topics/Plop-Tool.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Plop-Tool.md)</sub>

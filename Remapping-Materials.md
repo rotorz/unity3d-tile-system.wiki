@@ -33,4 +33,4 @@ See [Master Brushes] for further information regarding master brushes.
 <br/>[[&lt; Previous Page|Offset, Rotate and Scale Prefabs]] | [[Next Page &gt;|Oriented Brushes]]
 
 
-<sub>Source: [topics/Remapping-Materials.md](https://github.com/kruncher/test/blob/master/docs/topics/Remapping-Materials.md)</sub>
+<sub>Source: [topics/Remapping-Materials.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Remapping-Materials.md)</sub>

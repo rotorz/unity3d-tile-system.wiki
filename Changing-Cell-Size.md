@@ -61,4 +61,4 @@ reflect this.
 <br/>[[&lt; Previous Page|Using the Tile System Inspector]] | [[Next Page &gt;|Repairing a Tile System]]
 
 
-<sub>Source: [topics/Changing-Cell-Size.md](https://github.com/kruncher/test/blob/master/docs/topics/Changing-Cell-Size.md)</sub>
+<sub>Source: [topics/Changing-Cell-Size.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Changing-Cell-Size.md)</sub>

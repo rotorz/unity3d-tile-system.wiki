@@ -18,4 +18,4 @@ it is possible to specify flags.
   Empty brushes can be created using the create brush window.
 
 
-<sub>Source: [topics/Empty-Brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Empty-Brushes.md)</sub>
+<sub>Source: [topics/Empty-Brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Empty-Brushes.md)</sub>

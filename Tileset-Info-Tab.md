@@ -66,4 +66,4 @@ Delta
 <br/>[[&lt; Previous Page|Tileset Modify Tileset Tab]] | [[Next Page &gt;|Lookup Tileset Brush]]
 
 
-<sub>Source: [topics/Tileset-Info-Tab.md](https://github.com/kruncher/test/blob/master/docs/topics/Tileset-Info-Tab.md)</sub>
+<sub>Source: [topics/Tileset-Info-Tab.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tileset-Info-Tab.md)</sub>

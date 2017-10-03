@@ -26,4 +26,4 @@ fro between an oriented brush and its nested brushes.
 <br/>[[&lt; Previous Page|Remove Variation]] | [[Next Page &gt;|Reorder Variation]]
 
 
-<sub>Source: [topics/Looking-up-a-Variation.md](https://github.com/kruncher/test/blob/master/docs/topics/Looking-up-a-Variation.md)</sub>
+<sub>Source: [topics/Looking-up-a-Variation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Looking-up-a-Variation.md)</sub>

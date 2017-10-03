@@ -100,4 +100,4 @@ The way in which prefab instances are positioned can be influenced using the tra
 properties of tile prefabs themselves.
 
 
-<sub>Source: [topics/Tiles-not-positioned,-rotated-or-scaled-as-expected.md](https://github.com/kruncher/test/blob/master/docs/topics/Tiles-not-positioned,-rotated-or-scaled-as-expected.md)</sub>
+<sub>Source: [topics/Tiles-not-positioned,-rotated-or-scaled-as-expected.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tiles-not-positioned,-rotated-or-scaled-as-expected.md)</sub>

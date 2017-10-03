@@ -34,4 +34,4 @@ or linked prefab has been modified. Fortunately this can be resolved by refreshi
 tiles.
 
 
-<sub>Source: [topics/Changes-not-reflected-when-brush-is-modified.md](https://github.com/kruncher/test/blob/master/docs/topics/Changes-not-reflected-when-brush-is-modified.md)</sub>
+<sub>Source: [topics/Changes-not-reflected-when-brush-is-modified.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Changes-not-reflected-when-brush-is-modified.md)</sub>

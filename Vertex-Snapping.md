@@ -25,4 +25,4 @@ selecting the tile system in question and altering the property **Vertex Snap Th
 <br/>[[&lt; Previous Page|Tile System Optimization]] | [[Next Page &gt;|Smoothing]]
 
 
-<sub>Source: [topics/Vertex-Snapping.md](https://github.com/kruncher/test/blob/master/docs/topics/Vertex-Snapping.md)</sub>
+<sub>Source: [topics/Vertex-Snapping.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Vertex-Snapping.md)</sub>

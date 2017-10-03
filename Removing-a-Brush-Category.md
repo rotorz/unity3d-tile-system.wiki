@@ -29,4 +29,4 @@ only be accessible when using the **Show All** filter.
 <br/>[[&lt; Previous Page|Adding a Brush Category]] | [[Next Page &gt;|Common Brush Properties]]
 
 
-<sub>Source: [topics/Removing-a-Brush-Category.md](https://github.com/kruncher/test/blob/master/docs/topics/Removing-a-Brush-Category.md)</sub>
+<sub>Source: [topics/Removing-a-Brush-Category.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Removing-a-Brush-Category.md)</sub>

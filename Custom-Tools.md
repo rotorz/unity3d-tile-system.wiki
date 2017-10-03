@@ -17,4 +17,4 @@ skins that are provided by Unity if you intend to distribute your custom tool.
 <br/>[[&lt; Previous Page|Editor Scripting]] | [[Next Page &gt;|Frequently Asked Questions]]
 
 
-<sub>Source: [topics/Custom-Tools.md](https://github.com/kruncher/test/blob/master/docs/topics/Custom-Tools.md)</sub>
+<sub>Source: [topics/Custom-Tools.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Custom-Tools.md)</sub>

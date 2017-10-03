@@ -30,4 +30,4 @@ be recalculated.
 artwork. Previously painted tiles will be updated automatically to reflect such changes.
 
 
-<sub>Source: [topics/Tileset-Modify-Tileset-Tab.md](https://github.com/kruncher/test/blob/master/docs/topics/Tileset-Modify-Tileset-Tab.md)</sub>
+<sub>Source: [topics/Tileset-Modify-Tileset-Tab.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tileset-Modify-Tileset-Tab.md)</sub>

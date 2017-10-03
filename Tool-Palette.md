@@ -120,4 +120,4 @@ you to reset tool options.
 <br/>[[&lt; Previous Page|User Interface]] | [[Next Page &gt;|Scene Palette]]
 
 
-<sub>Source: [topics/Tool-Palette.md](https://github.com/kruncher/test/blob/master/docs/topics/Tool-Palette.md)</sub>
+<sub>Source: [topics/Tool-Palette.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tool-Palette.md)</sub>

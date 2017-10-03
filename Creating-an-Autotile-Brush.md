@@ -47,4 +47,4 @@ tile size and edge correction method using **Autotile** section of **Create Brus
 window.
 
 
-<sub>Source: [topics/Creating-an-Autotile-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-an-Autotile-Brush.md)</sub>
+<sub>Source: [topics/Creating-an-Autotile-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-an-Autotile-Brush.md)</sub>

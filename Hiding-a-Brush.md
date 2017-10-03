@@ -22,4 +22,4 @@ designer. This is useful for intermediary brushes which are not intended for dir
 <br/>[[&lt; Previous Page|Creating a Master Brush]] | [[Next Page &gt;|Duplicating a Brush]]
 
 
-<sub>Source: [topics/Hiding-a-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Hiding-a-Brush.md)</sub>
+<sub>Source: [topics/Hiding-a-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Hiding-a-Brush.md)</sub>

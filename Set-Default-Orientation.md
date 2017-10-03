@@ -29,4 +29,4 @@ towards the left.
 for brush.
 
 
-<sub>Source: [topics/Set-Default-Orientation.md](https://github.com/kruncher/test/blob/master/docs/topics/Set-Default-Orientation.md)</sub>
+<sub>Source: [topics/Set-Default-Orientation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Set-Default-Orientation.md)</sub>

@@ -50,4 +50,4 @@ of this as find and replace for tiles!
 <br/>[[&lt; Previous Page|Tweaking Tiles]] | [[Next Page &gt;|Refreshing a Single Tile]]
 
 
-<sub>Source: [topics/Replace-by-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Replace-by-Brush.md)</sub>
+<sub>Source: [topics/Replace-by-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Replace-by-Brush.md)</sub>

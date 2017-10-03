@@ -31,4 +31,4 @@ be saved for future re-use if desired.
 and clicking the delete button.
 
 
-<sub>Source: [topics/Tile-System-Creation-Presets.md](https://github.com/kruncher/test/blob/master/docs/topics/Tile-System-Creation-Presets.md)</sub>
+<sub>Source: [topics/Tile-System-Creation-Presets.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tile-System-Creation-Presets.md)</sub>

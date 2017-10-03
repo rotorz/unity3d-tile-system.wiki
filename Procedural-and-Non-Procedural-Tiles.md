@@ -36,4 +36,4 @@ value of this setting is usually inherited by brushes, though can be overridden 
 brush basis where necessary.
 
 
-<sub>Source: [topics/Procedural-and-Non-Procedural-Tiles.md](https://github.com/kruncher/test/blob/master/docs/topics/Procedural-and-Non-Procedural-Tiles.md)</sub>
+<sub>Source: [topics/Procedural-and-Non-Procedural-Tiles.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Procedural-and-Non-Procedural-Tiles.md)</sub>

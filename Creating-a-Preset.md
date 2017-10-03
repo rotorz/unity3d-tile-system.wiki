@@ -37,4 +37,4 @@ New preset should have been created and selected in **Preset** drop-down box.
 <br/>[[&lt; Previous Page|Tile System Creation Presets]] | [[Next Page &gt;|Modifying a Preset]]
 
 
-<sub>Source: [topics/Creating-a-Preset.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-a-Preset.md)</sub>
+<sub>Source: [topics/Creating-a-Preset.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-a-Preset.md)</sub>

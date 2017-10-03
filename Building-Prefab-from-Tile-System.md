@@ -51,4 +51,4 @@ asset whilst the original tile system is left untouched.
 <br/>[[&lt; Previous Page|Tile System Runtime Options]] | [[Next Page &gt;|Building Entire Scene]]
 
 
-<sub>Source: [topics/Building-Prefab-from-Tile-System.md](https://github.com/kruncher/test/blob/master/docs/topics/Building-Prefab-from-Tile-System.md)</sub>
+<sub>Source: [topics/Building-Prefab-from-Tile-System.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Building-Prefab-from-Tile-System.md)</sub>

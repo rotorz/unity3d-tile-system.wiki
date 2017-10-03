@@ -67,4 +67,4 @@ You will need to create tileset brushes before you are ready to use your new til
 tiles. The same selection of properties will be applied to each created brush.
 
 
-<sub>Source: [topics/Creating-a-Tileset.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-a-Tileset.md)</sub>
+<sub>Source: [topics/Creating-a-Tileset.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-a-Tileset.md)</sub>

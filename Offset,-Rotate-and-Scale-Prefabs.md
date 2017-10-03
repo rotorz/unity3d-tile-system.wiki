@@ -40,4 +40,4 @@ This utility function aims to make it easier to define prefab offsets for your b
 <br/>[[&lt; Previous Page|Extended Properties]] | [[Next Page &gt;|Remapping Materials]]
 
 
-<sub>Source: [topics/Offset,-Rotate-and-Scale-Prefabs.md](https://github.com/kruncher/test/blob/master/docs/topics/Offset,-Rotate-and-Scale-Prefabs.md)</sub>
+<sub>Source: [topics/Offset,-Rotate-and-Scale-Prefabs.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Offset,-Rotate-and-Scale-Prefabs.md)</sub>

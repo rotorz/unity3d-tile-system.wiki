@@ -75,4 +75,4 @@ complicated when inner joins are needed due to the quantity of permutations that
 introduced. Autotiles provide an easier way for artists to create such tilesets.
 
 
-<sub>Source: [topics/Tilesets.md](https://github.com/kruncher/test/blob/master/docs/topics/Tilesets.md)</sub>
+<sub>Source: [topics/Tilesets.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tilesets.md)</sub>

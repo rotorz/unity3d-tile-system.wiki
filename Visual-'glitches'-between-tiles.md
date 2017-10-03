@@ -73,4 +73,4 @@ system. Please note that changes will only become apparent when tile system is r
 <br/>[[&lt; Previous Page|Editor performs slowly with lots of tiles]] | [[Next Page &gt;|Poor texture alignment in tileset brushes]]
 
 
-<sub>Source: [topics/Visual-'glitches'-between-tiles.md](https://github.com/kruncher/test/blob/master/docs/topics/Visual-%27glitches%27-between-tiles.md)</sub>
+<sub>Source: [topics/Visual-'glitches'-between-tiles.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Visual-%27glitches%27-between-tiles.md)</sub>

@@ -33,4 +33,4 @@ Material asset should then be selected and highlighted in **Project** window.
 <br/>[[&lt; Previous Page|Creating a Tileset]] | [[Next Page &gt;|Changing Atlas Texture]]
 
 
-<sub>Source: [topics/Locating-Atlas-Material.md](https://github.com/kruncher/test/blob/master/docs/topics/Locating-Atlas-Material.md)</sub>
+<sub>Source: [topics/Locating-Atlas-Material.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Locating-Atlas-Material.md)</sub>

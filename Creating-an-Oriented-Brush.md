@@ -32,4 +32,4 @@ You should then see something like the following:
 <br/>[[&lt; Previous Page|Fallback Orientation]] | [[Next Page &gt;|Define or Find Orientation]]
 
 
-<sub>Source: [topics/Creating-an-Oriented-Brush.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-an-Oriented-Brush.md)</sub>
+<sub>Source: [topics/Creating-an-Oriented-Brush.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-an-Oriented-Brush.md)</sub>

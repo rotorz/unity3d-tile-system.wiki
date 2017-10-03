@@ -41,4 +41,4 @@ be recalculated.
 artwork. Previously painted tiles will be updated automatically to reflect such changes.
 
 
-<sub>Source: [topics/Showing-Tileset-in-Designer.md](https://github.com/kruncher/test/blob/master/docs/topics/Showing-Tileset-in-Designer.md)</sub>
+<sub>Source: [topics/Showing-Tileset-in-Designer.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Showing-Tileset-in-Designer.md)</sub>

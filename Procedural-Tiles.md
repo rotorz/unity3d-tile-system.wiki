@@ -20,4 +20,4 @@ easily, see [Add Collider].
 <br/>[[&lt; Previous Page|Procedural and Non Procedural Tiles]] | [[Next Page &gt;|Non Procedural Tiles]]
 
 
-<sub>Source: [topics/Procedural-Tiles.md](https://github.com/kruncher/test/blob/master/docs/topics/Procedural-Tiles.md)</sub>
+<sub>Source: [topics/Procedural-Tiles.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Procedural-Tiles.md)</sub>

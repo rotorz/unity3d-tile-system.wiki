@@ -22,4 +22,4 @@ alongside the provided tools in the **Tools** palette. For consistency we recomm
 custom tools should only interact with the active tile system.
 
 
-<sub>Source: [topics/Editor-Scripting.md](https://github.com/kruncher/test/blob/master/docs/topics/Editor-Scripting.md)</sub>
+<sub>Source: [topics/Editor-Scripting.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Editor-Scripting.md)</sub>

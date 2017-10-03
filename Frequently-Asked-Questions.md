@@ -80,4 +80,4 @@ scenes that contain runtime components. See [Stripping].
 <br/>[[&lt; Previous Page|Custom Tools]] | [[Next Page &gt;|Troubleshooting]]
 
 
-<sub>Source: [topics/Frequently-Asked-Questions.md](https://github.com/kruncher/test/blob/master/docs/topics/Frequently-Asked-Questions.md)</sub>
+<sub>Source: [topics/Frequently-Asked-Questions.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Frequently-Asked-Questions.md)</sub>

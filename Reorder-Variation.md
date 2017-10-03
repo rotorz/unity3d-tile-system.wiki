@@ -26,4 +26,4 @@ orientation.
 <br/>[[&lt; Previous Page|Looking up a Variation]] | [[Next Page &gt;|Copy Variation]]
 
 
-<sub>Source: [topics/Reorder-Variation.md](https://github.com/kruncher/test/blob/master/docs/topics/Reorder-Variation.md)</sub>
+<sub>Source: [topics/Reorder-Variation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Reorder-Variation.md)</sub>

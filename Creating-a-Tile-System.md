@@ -91,4 +91,4 @@ A new tile system should have been added to your scene.
 Saved presets can be accessed from the **Preset** popup field.
 
 
-<sub>Source: [topics/Creating-a-Tile-System.md](https://github.com/kruncher/test/blob/master/docs/topics/Creating-a-Tile-System.md)</sub>
+<sub>Source: [topics/Creating-a-Tile-System.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Creating-a-Tile-System.md)</sub>

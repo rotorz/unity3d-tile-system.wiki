@@ -46,4 +46,4 @@ orientations which is useful when working with brushes which have lots of them.
 <br/>[[&lt; Previous Page|Creating an Oriented Brush]] | [[Next Page &gt;|Set Default Orientation]]
 
 
-<sub>Source: [topics/Define-or-Find-Orientation.md](https://github.com/kruncher/test/blob/master/docs/topics/Define-or-Find-Orientation.md)</sub>
+<sub>Source: [topics/Define-or-Find-Orientation.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Define-or-Find-Orientation.md)</sub>

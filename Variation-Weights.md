@@ -38,4 +38,4 @@ following will always paint diamond variations when randomization is being used:
 <br/>[[&lt; Previous Page|What is an Orientation]] | [[Next Page &gt;|Coalesce Mode]]
 
 
-<sub>Source: [topics/Variation-Weights.md](https://github.com/kruncher/test/blob/master/docs/topics/Variation-Weights.md)</sub>
+<sub>Source: [topics/Variation-Weights.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Variation-Weights.md)</sub>

@@ -96,4 +96,4 @@ the following orientation:
 <br/>[[&lt; Previous Page|Switching Between Tile Systems]] | [[Next Page &gt;|Tweaking Tiles]]
 
 
-<sub>Source: [topics/Status-Panel.md](https://github.com/kruncher/test/blob/master/docs/topics/Status-Panel.md)</sub>
+<sub>Source: [topics/Status-Panel.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Status-Panel.md)</sub>

@@ -93,4 +93,4 @@ for all brushes project-wide or overridden on a per brush basis.
 <br/>[[&lt; Previous Page|Common Brush Properties]] | [[Next Page &gt;|Offset, Rotate and Scale Prefabs]]
 
 
-<sub>Source: [topics/Extended-Properties.md](https://github.com/kruncher/test/blob/master/docs/topics/Extended-Properties.md)</sub>
+<sub>Source: [topics/Extended-Properties.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Extended-Properties.md)</sub>

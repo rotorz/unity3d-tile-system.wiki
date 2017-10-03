@@ -36,4 +36,4 @@ or linked prefab has been modified. Fortunately this can be resolved by refreshi
 tiles.
 
 
-<sub>Source: [topics/Updated-tileset-not-reflected.md](https://github.com/kruncher/test/blob/master/docs/topics/Updated-tileset-not-reflected.md)</sub>
+<sub>Source: [topics/Updated-tileset-not-reflected.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Updated-tileset-not-reflected.md)</sub>

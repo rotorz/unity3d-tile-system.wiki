@@ -54,4 +54,4 @@ deselecting **Display chunk boundaries** (see [User Preferences]).
 when optimizing your scenes.
 
 
-<sub>Source: [topics/Chunks.md](https://github.com/kruncher/test/blob/master/docs/topics/Chunks.md)</sub>
+<sub>Source: [topics/Chunks.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Chunks.md)</sub>

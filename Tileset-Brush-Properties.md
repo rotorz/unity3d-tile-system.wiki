@@ -72,4 +72,4 @@ interface.
 whilst other specialized properties are specific to certain brush types.
 
 
-<sub>Source: [topics/Tileset-Brush-Properties.md](https://github.com/kruncher/test/blob/master/docs/topics/Tileset-Brush-Properties.md)</sub>
+<sub>Source: [topics/Tileset-Brush-Properties.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tileset-Brush-Properties.md)</sub>

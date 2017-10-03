@@ -65,4 +65,4 @@ which they coalesce.
 <br/>[[&lt; Previous Page|Variation Weights]] | [[Next Page &gt;|Fallback Orientation]]
 
 
-<sub>Source: [topics/Coalesce-Mode.md](https://github.com/kruncher/test/blob/master/docs/topics/Coalesce-Mode.md)</sub>
+<sub>Source: [topics/Coalesce-Mode.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Coalesce-Mode.md)</sub>

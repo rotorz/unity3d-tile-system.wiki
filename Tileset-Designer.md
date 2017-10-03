@@ -46,4 +46,4 @@ metrics are shown to right of atlas preview.
 instance for any available tile.
 
 
-<sub>Source: [topics/Tileset-Designer.md](https://github.com/kruncher/test/blob/master/docs/topics/Tileset-Designer.md)</sub>
+<sub>Source: [topics/Tileset-Designer.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tileset-Designer.md)</sub>

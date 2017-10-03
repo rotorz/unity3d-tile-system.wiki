@@ -20,4 +20,4 @@ collectables, enemies, trigger points, etc.
 <br/>[[&lt; Previous Page|Status Panel]] | [[Next Page &gt;|Replace by Brush]]
 
 
-<sub>Source: [topics/Tweaking-Tiles.md](https://github.com/kruncher/test/blob/master/docs/topics/Tweaking-Tiles.md)</sub>
+<sub>Source: [topics/Tweaking-Tiles.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tweaking-Tiles.md)</sub>

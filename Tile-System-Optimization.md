@@ -60,4 +60,4 @@ systems in the current scene which will then be saved to a separate scene file. 
 scene should be retained so that you can make changes and then rebuild.
 
 
-<sub>Source: [topics/Tile-System-Optimization.md](https://github.com/kruncher/test/blob/master/docs/topics/Tile-System-Optimization.md)</sub>
+<sub>Source: [topics/Tile-System-Optimization.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Tile-System-Optimization.md)</sub>

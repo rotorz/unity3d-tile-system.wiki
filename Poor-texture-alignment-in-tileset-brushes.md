@@ -95,4 +95,4 @@ inset UV coordinates by half a texel, or to add borders around the edges of each
 your atlas.
 
 
-<sub>Source: [topics/Poor-texture-alignment-in-tileset-brushes.md](https://github.com/kruncher/test/blob/master/docs/topics/Poor-texture-alignment-in-tileset-brushes.md)</sub>
+<sub>Source: [topics/Poor-texture-alignment-in-tileset-brushes.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Poor-texture-alignment-in-tileset-brushes.md)</sub>

@@ -40,4 +40,4 @@ Ensure that **Inspector** window is shown by selecting **Window | Inspector**.
 <br/>[[&lt; Previous Page|Changing Cell Size]] | [[Next Page &gt;|Clearing a Tile System]]
 
 
-<sub>Source: [topics/Repairing-a-Tile-System.md](https://github.com/kruncher/test/blob/master/docs/topics/Repairing-a-Tile-System.md)</sub>
+<sub>Source: [topics/Repairing-a-Tile-System.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Repairing-a-Tile-System.md)</sub>

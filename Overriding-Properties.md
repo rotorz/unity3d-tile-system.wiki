@@ -34,4 +34,4 @@ certain types of brush.
 <br/>[[&lt; Previous Page|Alias Brushes]] | [[Next Page &gt;|Creating an Alias Brush]]
 
 
-<sub>Source: [topics/Overriding-Properties.md](https://github.com/kruncher/test/blob/master/docs/topics/Overriding-Properties.md)</sub>
+<sub>Source: [topics/Overriding-Properties.md](https://github.com/rotorz/unity3d-tile-system/blob/master/docs/topics/Overriding-Properties.md)</sub>
